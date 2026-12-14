@@ -56,3 +56,12 @@ Contributions are welcome! If you find a bug or have suggestions for improvement
 
 ## License
 This project is licensed under the MIT License.
+
+## Database password for Docker Compose
+
+Before the first run, create the password file. Git ignores it.
+
+```bash
+mkdir -p secrets
+printf %s '<choose-a-password>' > secrets/mysql_password.txt
+```
